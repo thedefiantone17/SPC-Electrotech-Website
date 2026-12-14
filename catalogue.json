@@ -1,0 +1,32 @@
+[
+  {
+    "title": "MCC & PCC panels",
+    "description": "Fixed-type motor control centres (MCC) organize motor feeders, while power control centres (PCC) distribute incoming power. Share your load schedule, feeder arrangement and supply ratings.",
+    "category": "Control panels"
+  },
+  {
+    "title": "Instrumentation panels",
+    "description": "Monitor and control industrial processes with instrumentation panels configured around the required instrument list, control signals and operating sequence. Discuss your process requirements with SPC.",
+    "category": "Control panels"
+  },
+  {
+    "title": "AMF & synchronizing panels",
+    "description": "Automatic mains failure (AMF) and synchronizing panels support standby generator applications. Specify generator ratings, the operating sequence and whether synchronization is required.",
+    "category": "Control panels"
+  },
+  {
+    "title": "Power process panels",
+    "description": "Power and process control panels bring electrical distribution and control requirements together for industrial equipment. Share your equipment list, control philosophy and electrical drawings.",
+    "category": "Control panels"
+  },
+  {
+    "title": "Distribution & isolator panels",
+    "description": "Distribution boards route power to outgoing circuits; isolator panels support equipment isolation as specified in the electrical design. Share circuit schedules, supply ratings and enclosure requirements.",
+    "category": "Power distribution"
+  },
+  {
+    "title": "Bus ducts & rising mains",
+    "description": "Bus ducts carry power between electrical equipment; rising mains support vertical distribution through buildings. Confirm route, current ratings, connection arrangements and available space.",
+    "category": "Power distribution"
+  }
+]

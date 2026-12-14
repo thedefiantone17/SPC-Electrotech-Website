@@ -1,0 +1,221 @@
+[
+  {
+    "slug": "industrial-process-plants",
+    "name": "Industrial & process plants",
+    "title": "Industrial Electrical Control Panels",
+    "description": "Explore SPC Electrotech's custom MCC, PCC and instrumentation panels for industrial and process plant power distribution and control.",
+    "h1": "Electrical control panels for industrial & process plants",
+    "hero": "industry-industrial.webp",
+    "intro": "Power distribution and control equipment for manufacturing, process plants, pumps and motor-driven applications.",
+    "overviewHeading": "Powering modern industrial operations",
+    "overview": [
+      "A production line depends on much more than the electricity entering a plant. Motors, pumps, process equipment and monitoring systems all rely on panels that are specified around the way a facility operates.",
+      "SPC Electrotech has manufactured custom low-tension switchboards and instrumentation panels since 1993. Its published catalogue covers fixed MCC and PCC panels, instrumentation, power process panels and standby control. For a plant planning a new line or an expansion, the starting point is the load schedule and the plant's operating requirements."
+    ],
+    "overviewPhoto": "upgrade-panel.webp",
+    "overviewAlt": "Illustrative engineer reviewing an electrical panel schematic",
+    "challengesHeading": "Electrical challenges in manufacturing facilities",
+    "challenges": [
+      [
+        "mcc",
+        "Motor-driven loads",
+        "Motors and pumps have different starting and operating requirements. Panel selection needs to reflect the equipment ratings and feeder arrangements."
+      ],
+      [
+        "instrumentation",
+        "Process monitoring",
+        "A process line may require instrumentation and control signals integrated with the plant's operating requirements."
+      ],
+      [
+        "distribution",
+        "Operational continuity",
+        "Plan power distribution and circuit isolation around the facility's maintenance needs and operating schedule."
+      ]
+    ],
+    "solutionsHeading": "Control solutions for industrial applications",
+    "solutions": [
+      [
+        "Power distribution and motor control",
+        "A power control centre receives and distributes supply, while a motor control centre groups the feeders for pumps, compressors and other driven equipment. SPC's published fixed-type PCC specification lists operation at 415 V and current up to 6,300 A; the actual panel rating and protection requirements must be agreed for the project. Start with the approved single-line diagram and motor schedule."
+      ],
+      [
+        "Instrumentation and process equipment",
+        "Instrumentation and power process panels can be configured around the specified monitoring and control requirements. SPC's published company profile also lists drive control and capacitor panels, which may be discussed where the project scope calls for them."
+      ]
+    ],
+    "sectors": "Chemical and petrochemical plants, pharmaceutical manufacturing, distilleries, rice and sugar processing, and pump and motor industries.",
+    "products": [
+      "MCC & PCC panels",
+      "Instrumentation panels",
+      "Power process panels"
+    ],
+    "faqs": [
+      [
+        "What information is needed to specify an industrial control panel?",
+        "Share the load schedule, supply voltage and current ratings, motor or equipment list, feeder requirements, single-line diagram and installation conditions."
+      ],
+      [
+        "What is the difference between an MCC and a PCC panel?",
+        "An MCC focuses on motor feeders and control. A PCC is used to distribute power to electrical loads. The exact arrangement depends on the project design."
+      ],
+      [
+        "Can instrumentation and process control panels be customized?",
+        "SPC manufactures custom-built electrical and instrumentation panels. Discuss the instrument list, control signals and enclosure requirements with its technical team."
+      ],
+      [
+        "What industries does SPC serve?",
+        "Its published industry list covers chemical, petrochemical, pharmaceutical, distillery, rice and sugar processing and pump and motor applications."
+      ]
+    ],
+    "ctaTitle": "Discuss your industrial project",
+    "ctaText": "Send SPC your electrical drawings, equipment ratings or panel schedule to discuss your project requirements.",
+    "solutionPhoto": "solution-industrial.webp",
+    "solutionAlt": "Illustrative technician assembling an electrical control panel"
+  },
+  {
+    "slug": "commercial-residential-buildings",
+    "name": "Commercial & residential buildings",
+    "title": "Electrical Distribution for Commercial and Residential Buildings",
+    "description": "Discover electrical distribution boards, PCC panels, bus ducts and rising mains from SPC Electrotech for commercial and residential building projects.",
+    "h1": "Electrical distribution for commercial & residential buildings",
+    "hero": "industry-buildings.webp",
+    "intro": "Power distribution equipment for multi-storey developments, commercial facilities, hotels and residential properties.",
+    "overviewHeading": "Powering modern buildings",
+    "overview": [
+      "The electrical demands of a building change throughout the day. Lifts, lighting, pumps, ventilation and individual circuits all depend on an organized distribution network, particularly in multi-storey and mixed-use developments.",
+      "SPC's published company profile identifies shopping malls, hotels and residential apartments among its applications. For a building project, panel selection begins with the electrical consultant's load schedule, the location of electrical rooms and the space available for distribution routes."
+    ],
+    "overviewPhoto": "hero-switchgear.webp",
+    "overviewAlt": "Illustrative row of low-voltage switchgear cabinets",
+    "challengesHeading": "Managing electrical demand across developments",
+    "challenges": [
+      [
+        "distribution",
+        "Multiple load zones",
+        "Common areas, equipment and tenant circuits require distribution arrangements suited to the building's electrical layout."
+      ],
+      [
+        "bus",
+        "Vertical distribution",
+        "Multi-storey buildings need carefully planned power routes between electrical rooms and floors, with adequate installation space."
+      ],
+      [
+        "amf",
+        "Standby supply",
+        "Where backup generation forms part of the approved design, changeover arrangements need to match the intended standby loads."
+      ]
+    ],
+    "solutionsHeading": "Electrical distribution designed around your building",
+    "solutions": [
+      [
+        "Main distribution and circuit-level equipment",
+        "Power control centres and distribution boards help organize incoming power and outgoing circuits. Isolator panels support isolation arrangements specified by the electrical consultant."
+      ],
+      [
+        "Power routes across floors and plant rooms",
+        "For a multi-storey building, bus ducts and rising mains are options for carrying power between electrical rooms and floors. The electrical consultant specifies the route, load ratings and connection points. Where standby generation is part of the design, discuss AMF or synchronizing panels with SPC."
+      ]
+    ],
+    "sectors": "Residential apartments, office complexes, shopping malls, hotels and mixed-use developments.",
+    "products": [
+      "MCC & PCC panels",
+      "Distribution & isolator panels",
+      "Bus ducts & rising mains"
+    ],
+    "faqs": [
+      [
+        "What is a rising main in a building?",
+        "A rising main distributes electrical power vertically between floors. Its rating, layout and connection arrangements depend on the building's load schedule."
+      ],
+      [
+        "What is the role of a distribution board?",
+        "A distribution board divides electrical supply into outgoing circuits according to the building's electrical design."
+      ],
+      [
+        "Can SPC supply panels for a new commercial building?",
+        "SPC's published range includes custom-built power control centres, distribution boards, isolators, bus ducts and rising mains. Share your project specifications to discuss suitability."
+      ],
+      [
+        "What documents help with a building panel enquiry?",
+        "An electrical single-line diagram, panel schedule, supply ratings, outgoing circuit details and installation layout are useful starting points."
+      ]
+    ],
+    "ctaTitle": "Plan your next development",
+    "ctaText": "Share the building's panel schedule or electrical drawings with SPC to discuss the distribution equipment your project needs.",
+    "solutionPhoto": "solution-buildings.webp",
+    "solutionAlt": "Illustrative engineers inspecting electrical switchgear"
+  },
+  {
+    "slug": "hospitals-institutions",
+    "name": "Hospitals & institutions",
+    "title": "Electrical Panels for Hospitals and Institutions",
+    "description": "Explore power distribution, AMF and synchronizing panels from SPC Electrotech for hospitals, educational institutions and other essential facilities.",
+    "h1": "Electrical power solutions for hospitals & institutions",
+    "hero": "industry-institutions.webp",
+    "intro": "Power distribution and standby control equipment for healthcare, educational and public facilities.",
+    "overviewHeading": "Supporting essential electrical services",
+    "overview": [
+      "In a hospital, electrical infrastructure supports lighting, ventilation, lifts, medical equipment and many essential facility services. Educational and government buildings also depend on organized distribution systems to support daily operations.",
+      "SPC's published industry list includes hospitals and educational and medical institutions. In these facilities, the electrical consultant determines how essential and general loads are supplied, how standby power is arranged and which standards apply. SPC can discuss custom switchboards and control panels against that approved design."
+    ],
+    "overviewPhoto": "hero-contact.webp",
+    "overviewAlt": "Illustrative electrical engineers reviewing technical drawings",
+    "challengesHeading": "Electrical infrastructure requirements in essential facilities",
+    "challenges": [
+      [
+        "distribution",
+        "Essential load distribution",
+        "The electrical design needs to identify equipment and circuits requiring designated supply arrangements."
+      ],
+      [
+        "amf",
+        "Standby power coordination",
+        "Where generators are included, changeover and synchronization requirements must follow the approved electrical design."
+      ],
+      [
+        "instrumentation",
+        "Maintenance planning",
+        "Electrical assemblies should be specified with the facility's required isolation, access and maintenance arrangements in mind."
+      ]
+    ],
+    "solutionsHeading": "Power distribution and standby control solutions",
+    "solutions": [
+      [
+        "Main and departmental distribution",
+        "Power control centres and distribution boards support organized distribution across facility areas. Selection should follow the approved circuit schedules, load requirements and installation conditions."
+      ],
+      [
+        "Automatic changeover and synchronization",
+        "AMF panels support a specified automatic mains-failure changeover arrangement; synchronizing panels coordinate generators when the design calls for parallel operation. For hospital or institutional enquiries, share the standby supply arrangement and operating sequence. The facility engineer must confirm compliance and the complete supply architecture; a panel alone does not guarantee uninterrupted power."
+      ]
+    ],
+    "sectors": "Hospitals, medical facilities, educational institutions, universities and government buildings.",
+    "products": [
+      "MCC & PCC panels",
+      "Distribution & isolator panels",
+      "AMF & synchronizing panels"
+    ],
+    "faqs": [
+      [
+        "What electrical panels are commonly used in hospitals?",
+        "The facility's design may specify PCC panels, distribution boards and isolators, along with AMF or synchronizing panels where standby generation is required."
+      ],
+      [
+        "What is an AMF panel?",
+        "An automatic mains failure panel supports a specified standby power changeover arrangement when the normal supply fails. The operation depends on the generator and electrical system design."
+      ],
+      [
+        "Are all hospital loads treated the same?",
+        "No. The facility's electrical consultant determines essential and general load arrangements, applicable standards and supply requirements."
+      ],
+      [
+        "What should I send SPC for an institutional enquiry?",
+        "Share the single-line diagram, load schedule, standby supply arrangement, site requirements and any project-specific documentation requirements."
+      ]
+    ],
+    "ctaTitle": "Discuss your facility requirements",
+    "ctaText": "Send SPC the electrical drawings, load details and standby supply specifications to discuss equipment for your facility.",
+    "solutionPhoto": "solution-institutions.webp",
+    "solutionAlt": "Illustrative technical team reviewing electrical panel diagrams"
+  }
+]
